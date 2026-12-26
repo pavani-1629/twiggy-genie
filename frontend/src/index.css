@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-display: "Bricolage Grotesque", "Plus Jakarta Sans", system-ui, sans-serif;
+
+  /* Official Twiggy Genie Palette: Lavender x Tangerine x Midnight Plum */
+  --color-tangerine: #FF875E;
+  --color-tangerine-deep: #F06D41;
+  --color-lavender: #A78BFA;
+  --color-lavender-soft: #EFEAFF;
+  --color-violet: #7055C7;
+  --color-violet-deep: #5B40B0;
+  --color-plum: #29243D;
+  --color-plum-muted: #6F668E;
+  --color-peach: #FFF0E8;
+  --color-canvas: #F7F4FF;
+  --color-line: #E7E1F6;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  background-color: #F7F4FF;
+  color: #29243D;
+  font-family: var(--font-sans);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Selected signature gradient utilities (used sparingly) */
+.tg-gradient {
+  background: linear-gradient(135deg, #7055C7 0%, #A78BFA 48%, #FF875E 100%);
+}
+
+.tg-gradient-btn {
+  background: linear-gradient(135deg, #7055C7 0%, #926BE0 52%, #FF875E 100%);
+}
+
+.tg-gradient-soft {
+  background: linear-gradient(135deg, #EFEAFF 0%, #FFF0E8 100%);
+}
+
+.tg-hero-glow {
+  background:
+    radial-gradient(640px circle at 18% 12%, rgba(167, 139, 250, 0.24), transparent 55%),
+    radial-gradient(560px circle at 88% 82%, rgba(255, 135, 94, 0.24), transparent 55%),
+    #29243D;
+}
+
+.tg-shadow-card {
+  box-shadow: 0 12px 32px -18px rgba(41, 36, 61, 0.16), 0 2px 6px -2px rgba(112, 85, 199, 0.06);
+}
+
+.tg-shadow-float {
+  box-shadow: 0 22px 54px -22px rgba(41, 36, 61, 0.26), 0 4px 12px -4px rgba(112, 85, 199, 0.12);
+}
+
+@keyframes tgFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tg-fade-up {
+  animation: tgFadeUp 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.tg-no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.tg-no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #D6CCF0;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B8A8E6;
+}
