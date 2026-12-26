@@ -6,6 +6,7 @@ Twiggy Genie is a full-stack AI food-ordering platform spanning 120 restaurants 
 
 ---
 
+Backend Render Deployment link :  https://twiggy-genie-ogtg.onrender.com
 ## Features
 
 - **Per-User Auth & Profiles:** Email/password signup and login (`bcrypt` + HS256 JWT), dietary preferences (`veg`, `jain`, `eggetarian`, `nonveg`), allergen lists with alias normalization (e.g., `"peanuts"` → `"peanut"`), city, delivery address, and default budget.
